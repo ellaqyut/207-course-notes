@@ -26,9 +26,9 @@ public class Rectangle {
   }
 
   /**
-   * scales the rectangle
+   * Scales the rectangle by the given factor.
    *
-   * @param factor
+   * @param factor the scaling factor
    */
   public void scale(double factor) {
     width = width * factor;
